@@ -124,3 +124,15 @@ Status key: **V** = verified in the source shown; **V-sec** = verified only in a
 - SECP. Laws › Notifications (listing "SRO 2444 of 2025 – Adoption of IFRS 18 and IFRS 19"). https://www.secp.gov.pk/laws/notifications/
 - KPMG in Pakistan. *Accounting and sustainability reporting newsletter*, Q4 2025, p. 12. https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf
 - Haleon Pakistan Limited. Half-yearly report for the period ended 30 June 2026, note 2.4.2, p. 16 (PSX filing, 28 August 2026). https://dps.psx.com.pk/download/document/281953.pdf
+
+## 11. Addendum (11 December 2026): checks made after the ChatGPT review
+
+| # | Fact | Pinpoint | Status |
+|---|------|----------|--------|
+| 11.1 | In the first year, condensed interim reports present each heading the entity expects to use and the paras 69–74 subtotals. | IFRS 18 para C4 | V |
+| 11.2 | Interim reconciliations of each P/L line item cover the comparative periods immediately preceding the current and the cumulative current periods. | IFRS 18 para C5 | V |
+| 11.3 | Tax effect of MPM reconciling items: (a) statutory rate(s) applicable to the transaction, (b) reasonable pro rata allocation of current and deferred tax, or (c) another more appropriate method. | IFRS 18 B141 (B142 if more than one method is used) | V |
+| 11.4 | The para 83 note gives totals including impairment losses and reversals, and write-downs and reversals. For each total it gives the amount in each operating line item and lists line items outside operating that include it. | IFRS 18 para 83(a)–(b) | V |
+| 11.5 | Exceptions to investing classification of cash and cash equivalents for entities with specified main business activities. | IFRS 18 para 56 | V |
+| 11.6 | IAS 28 para 18 fair value option: for investments held by, or through, a venture capital organisation, mutual fund, unit trust or similar entity. IFRS 18 C7 lets eligible companies switch on transition. | KPMG IFRG, IAS 28 FVO Q&A (2026) | V-sec |
+| 11.7 | **Primary source obtained.** S.R.O. 2444(I)/2025, Islamabad, 12 December 2025. Issued under s.510 read with s.225(1) of the Companies Act 2017. Partially modifies S.R.O. 633(I)/2014 (10 July 2014). Replaces "IAS-1, Presentation of Financial Statements" with "IFRS-18, Presentation and Disclosure in Financial Statements" and adds IFRS-19 (unlisted subsidiaries without public accountability, excluding Third Schedule clauses 1(b)(ii), 1(b)(iia), 1(b)(iii)). Applies to annual reporting periods beginning on or after 1 January 2027. Silent on early adoption. No Gazette reference and no page numbers shown. File no. SMD/PRDD/Comp/(108)/2023. Opened 11 Dec 2026. | SECP, https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251 | V |
