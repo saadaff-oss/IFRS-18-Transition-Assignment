@@ -1,12 +1,12 @@
 # IFRS 18 Transition Analysis for Saher Distributors Limited
 
-**To:** Chief Financial Officer, Saher Distributors Limited · **Date:** December 2026 · **Status:** Draft 3 (shortened)
+**To:** Chief Financial Officer, Saher Distributors Limited · **Date:** December 2026 · **Status:** Draft 4
 
-> **How to read this paper.** Facts about IFRS 18, IAS 7, ICAP or SECP carry a citation, for example (IFRS 18, para 69). Text marked **Analysis** is our application of the cited rules to Saher. Saher is fictional; all figures (Rs million) come from the assignment brief. IFRS 18 and IAS 7 paragraph numbers were checked against the text reproduced in Commission Regulation (EU) 2026/338, which uses the IASB's numbering.
+> **How to read this paper.** Facts about IFRS 18, IAS 7, ICAP or SECP are cited, for example (IFRS 18, para 69). **Analysis** marks our application to Saher. Saher is fictional; figures (Rs million) are from the assignment brief. Paragraph numbers follow the IASB text as reproduced in Regulation (EU) 2026/338.
 
 ## 1. Executive Summary
 
-- **What changes.** IFRS 18 replaces IAS 1 (IFRS 18, para C8). Income and expenses go into five categories (para 47), and operating profit and profit before financing and income taxes become required subtotals (para 69). Management-defined performance measures (MPMs) are disclosed in the audited notes (paras 117–123). Interest and dividends move within the cash flow statement (IAS 7, paras 33A, 34A).
+- **What changes.** IFRS 18 replaces IAS 1 (IFRS 18, para C8). It introduces five categories (para 47), two new required subtotals (para 69), audited disclosure of management-defined performance measures (MPMs) (paras 117–123), and new cash flow classification of interest and dividends (IAS 7, paras 33A, 34A).
 - **When.** IFRS 18 applies to annual periods beginning on or after 1 January 2027 (IFRS 18, para C1), and SECP is reported to have adopted the same date (KPMG Pakistan, 2026, p. 12). **Analysis:** Saher's first IFRS 18 year ends **30 June 2028**. The comparative year ending **30 June 2027** is restated, and the first IFRS 18 quarter ends **30 September 2027**.
 - **Profit.** Profit before taxation stays at **1,510**. Operating profit falls from **1,845 to 1,665**, because interest (140) and dividends (40) move to investing.
 - **EBITDA and the covenant.** EBITDA re-based on IFRS 18 falls from **2,145 to 1,965**, and covenant cover falls from **5.23x to 4.79x** against a 4.0x minimum.
@@ -14,7 +14,7 @@
 
 ## 2. Introduction
 
-This paper explains what IFRS 18 changes, when it applies to Saher, and how it affects Saher's profit or loss, EBITDA, investor briefings, cash flows and loan covenant. We restate the year ended 30 June 2026 as a **dry run**. That year is not formally restated (section 4), but it shows the size and direction of every change.
+This paper explains IFRS 18 and its effect on Saher's reporting, EBITDA, investor briefings, cash flows and covenant. We restate the year ended 30 June 2026 as a **dry run**. That year is not formally restated (section 4), but it shows the size and direction of every change.
 
 ## 3. Background of IFRS 18
 
@@ -31,7 +31,6 @@ The IASB issued IFRS 18 in April 2024 to replace IAS 1 (IFRS Foundation, IFRS 18
 - For the comparative period, a reconciliation of each profit or loss line item from IAS 1 to IFRS 18 (para C3).
 - In the first year, interim reports show the subtotals in paras 69–74 (para C4), with reconciliations for comparative interim periods (para C5).
 - Eligible entities may change their IAS 28 para 18 election for associates (para C7).
-- The IAS 7 amendments apply with IFRS 18 (IAS 7, para 64).
 
 **Analysis:** We assume Saher, a distributor holding a strategic 30% stake, is not eligible for the C7 option. Its associate therefore stays equity-accounted, which the technical team should confirm (Recommendation 6).
 
@@ -78,7 +77,7 @@ Items are grouped by shared characteristics and disaggregated where the informat
 
 ### 5.5 Related Changes to IAS 7
 
-The indirect method now starts from operating profit (IAS 7, paras 18(b), 20). For entities like Saher, interest paid is financing, interest and dividends received are investing (para 34A), and dividends paid are financing (para 33A).
+The indirect method now starts from operating profit, not profit before tax (IAS 7, paras 18(b), 20). Interest and dividends, paid and received, must each be shown separately and classified the same way every period (para 31). For an entity without a specified main business activity, interest paid is financing, and interest and dividends received are investing (para 34A). Dividends paid are financing (para 33A). The changes apply when IFRS 18 is applied (para 64).
 
 ## 6. Impact on Saher Distributors Limited
 
@@ -130,7 +129,7 @@ The indirect method now starts from operating profit (IAS 7, paras 18(b), 20). F
 
 ### 6.3 Analysis of Changes
 
-**Analysis:** IAS 1 operating profit of 1,845, less interest 140 and dividends 40 moved to investing, gives IFRS 18 operating profit of **1,665**. "Other income" of 310 splits into 130 operating and 180 investing. Profit before taxation is unchanged at 1,510: 1,845 + 75 − 410 under IAS 1, and 1,665 + 255 − 410 under IFRS 18. Operating margin falls from 10.25% to 9.25%. This is a presentation change, not a change in performance.
+**Analysis:** IAS 1 operating profit of 1,845, less interest 140 and dividends 40 moved to investing, gives IFRS 18 operating profit of **1,665**. "Other income" of 310 splits into 130 operating and 180 investing. Profit before taxation is unchanged at 1,510: 1,845 + 75 − 410 under IAS 1, and 1,665 + 255 − 410 under IFRS 18. Operating margin falls from 10.25% to 9.25%, a presentation change only.
 
 ### 6.4 Impact on EBITDA
 
@@ -160,7 +159,12 @@ The indirect method now starts from operating profit (IAS 7, paras 18(b), 20). F
 | Headroom | 505 | 325 |
 | EBITDA fall that would cause a breach | 23.5% | 16.5% |
 
-Saher passes on both bases, but headroom falls by 36%. Whether the loan applies "as reported" figures or frozen GAAP decides which column governs, and the brief does not give the agreement's terms.
+Saher passes on both bases, but headroom falls by 36%. Which column governs depends on the loan agreement, which the brief does not give:
+
+- **"As reported" definition:** the test moves to 1,965 from the first IFRS 18 reporting date, and possibly earlier if the restated FY2027 figures are used for a test.
+- **Frozen GAAP:** the 2,145 basis continues, but Saher must prepare a separate reconciliation for the lender each period.
+- **Finance costs:** if the agreement defines this as the financing category, the amount stays at 410, because all of Saher's finance costs are classified as financing. If interest income is netted, the lender must agree how the 140 now in investing is treated.
+- **Quarterly tests:** if the covenant is tested each quarter, the issue arises from the quarter ending 30 September 2027.
 
 ## 7. Key Risks During Transition
 
@@ -194,17 +198,15 @@ Saher passes on both bases, but headroom falls by 36%. Whether the loan applies 
 
 ## 9. Conclusion
 
-IFRS 18 leaves Saher's profit before taxation at 1,510 but changes the figures people use: operating profit falls to 1,665, EBITDA to 1,965, and operating cash flow rises by 220. FY2028 is the first IFRS 18 year, but the FY2027 comparative is already being recorded, so the loan review and data capture cannot wait.
+Profit before taxation stays at 1,510, but operating profit falls to 1,665, EBITDA to 1,965, and operating cash flow rises by 220. The FY2027 comparative is already being recorded, so the loan review and data capture cannot wait.
 
 ## 10. Could Not Be Verified
 
-1. The S.R.O. 2444(I)/2025 text and its Gazette publication. SECP's page returned a server error on 11 December 2026, so we relied on KPMG Pakistan and a PSX filing.
+1. The S.R.O. 2444(I)/2025 text and Gazette notice (SECP's page failed on 11 December 2026); we relied on KPMG and a PSX filing.
 2. Whether SECP permits early adoption.
-3. The IFRS Foundation's own text of the standard, which requires a subscription. We used the EU reproduction.
-4. The Basis for Conclusions and Illustrative Examples, which are not cited.
-5. Whether a third balance sheet is required on transition, so the paper makes no claim on it.
-6. The WWF and IAS 12 treatment, which is a judgement.
-7. Saher's loan agreement terms, which the brief does not give.
+3. The IFRS Foundation's subscription-only text, Basis for Conclusions and Illustrative Examples; we used the EU reproduction.
+4. Whether a third balance sheet is required on transition; no claim is made.
+5. WWF under IAS 12 (a judgement) and Saher's loan terms (not given).
 
 ## 11. References
 
