@@ -1,6 +1,6 @@
 # IFRS 18 Transition Analysis for Saher Distributors Limited
 
-**To:** Chief Financial Officer, Saher Distributors Limited · **Date:** December 2026 · **Status:** Draft 6 (S.R.O. cited from source)
+**To:** Chief Financial Officer, Saher Distributors Limited · **Date:** December 2026 · **Status:** Final
 
 > **How to read this paper.** Facts about IFRS 18, IAS 7, ICAP or SECP are cited, for example (IFRS 18, para 69). **Analysis** marks our application to Saher. Saher is fictional. Figures (Rs million) are taken from, and were checked against, the assignment brief, pp. 5–7. Paragraph numbers follow the IASB text as reproduced in Regulation (EU) 2026/338.
 
