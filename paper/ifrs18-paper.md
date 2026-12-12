@@ -135,7 +135,7 @@ The indirect method now starts from operating profit (IAS 7, paras 18(b), 20). I
 **Analysis:** Current EBITDA is 1,845 + 300 = 2,145.
 
 - **Option A (recommended):** operating profit before depreciation, amortisation and IAS 36 impairments, which is 1,665 + 300 = **1,965**. It is excluded from MPMs (para 118(b)). The brief shows no IAS 36 impairments. Inventory write-downs fall under IAS 2 and are not added back.
-- **Option B:** keep 2,145, which adds back the 180 of investing income. This is an MPM and needs a reconciliation in the notes (paras 117, 121–123).
+- **Option B:** keep 2,145, which adds back the 180 of investing income. This is an MPM if used in public communications, and then needs a reconciliation in the notes (paras 117, 121–123).
 
 Any differently adjusted EBITDA Saher publishes would be an MPM.
 

@@ -346,26 +346,32 @@ The reviewer agrees profit before tax to the IAS 1 figures, recomputes the subto
 ## 12. Implementation Checklist
 
 **By 31 January 2027**
+
 - [ ] S.R.O. copy kept on file; legal view on early adoption (T2)
 - [ ] Accounts tagged, mixed accounts split, postings back-filled from 1 July 2026 (4.3)
 - [ ] Deposit and T-bill maturities recorded (JP1)
 
 **By 31 March 2027**
+
 - [ ] Covenant basis agreed with lender (7.4)
 - [ ] Board approves Option A EBITDA (7.2)
 
 **By 30 April 2027**
+
 - [ ] MPM register tested; B141 tax method chosen (7.3)
 - [ ] JP1–JP4 signed (11.3)
 
 **By 30 June 2027**
+
 - [ ] Templates: P&L (6.1), para 82(b) and 83 notes (10), cash flow (8.4), interim pack (9.3)
 
 **By 31 August 2027**
+
 - [ ] FY2027 IFRS 18 statement, C3 reconciliation, para 83 note, MPM note and cash flow (5.1)
 - [ ] Investor bridge ready for FY2027 results (T10)
 
 **FY2028**
+
 - [ ] Each quarter: C4 format, C5 reconciliations, MPM note (9.3)
 - [ ] Adjusted EPS only in the notes (10.2)
 - [ ] Annual accounts to 30 June 2028 (T13)
