@@ -6,7 +6,7 @@
 
 ## 1. Executive Summary
 
-- **What changes.** IFRS 18 replaces IAS 1 (IFRS 18, para C8) with five categories (para 47), two new required subtotals (para 69), audited disclosure of management-defined performance measures (MPMs) (paras 117–123) and new cash flow classification (IAS 7, paras 33A, 34A).
+- **What changes.** IFRS 18 replaces IAS 1 (IFRS 18, para C8) with five categories (para 47), two new required subtotals (para 69), disclosure of management-defined performance measures (MPMs) in a note to the financial statements (paras 117–123) and new cash flow classification (IAS 7, paras 33A, 34A).
 - **When.** The standard is effective for annual periods beginning on or after 1 January 2027 (IFRS 18, para C1). SECP applies the same date in Pakistan (SECP, S.R.O. 2444(I)/2025). **Analysis:** Saher's year begins on 1 July, so its first IFRS 18 annual period is the year ending **30 June 2028**. The year ending **30 June 2027** is the restated comparative.
 - **Profit.** Profit before taxation stays at **1,510**. Operating profit falls from **1,845 to 1,665**, because interest (140) and dividends (40) move to investing.
 - **EBITDA and covenant.** EBITDA re-based on IFRS 18 is **1,965**, compared with 2,145 today. *If* the loan agreement follows reported figures, cover falls from **5.23x to 4.79x** against a 4.0x minimum.
@@ -92,7 +92,7 @@ The indirect method now starts from operating profit (IAS 7, paras 18(b), 20). I
 | Gain on disposal of vehicles | 30 | Operating | PP&E disposal (B60) |
 | Scrap sales | 100 | Operating | Main business (para 52) |
 | WPPF and WWF | (70) | Operating | Treated as not IAS 12 income tax. **Judgement:** any part that is an IAS 12 tax moves to income taxes (para 67) |
-| Exchange loss on supplier payable | (25) | Operating | Follows the operating payable (B65; para 61) |
+| Exchange loss on supplier payable | (25) | Operating | Follows the operating payable (B65) |
 | Interest on running finance and term loan | (350) | Financing | Finance-only liabilities (paras 59(a), 60) |
 | Interest on lease liabilities | (60) | Financing | B53(c), B54 |
 | Share of profit of associate | 75 | Investing | Associates are investing however strategic (para 53(a)). The para 55 exceptions do not apply |
@@ -135,7 +135,7 @@ The indirect method now starts from operating profit (IAS 7, paras 18(b), 20). I
 **Analysis:** Current EBITDA is 1,845 + 300 = 2,145.
 
 - **Option A (recommended):** operating profit before depreciation, amortisation and IAS 36 impairments, which is 1,665 + 300 = **1,965**. It is excluded from MPMs (para 118(b)). The brief shows no IAS 36 impairments. Inventory write-downs fall under IAS 2 and are not added back.
-- **Option B:** keep 2,145, which adds back the 180 of investing income. This is an MPM and needs an audited reconciliation (paras 117, 121–123).
+- **Option B:** keep 2,145, which adds back the 180 of investing income. This is an MPM and needs a reconciliation in the notes (paras 117, 121–123).
 
 Any differently adjusted EBITDA Saher publishes would be an MPM.
 

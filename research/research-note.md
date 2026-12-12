@@ -136,3 +136,20 @@ Status key: **V** = verified in the source shown; **V-sec** = verified only in a
 | 11.5 | Exceptions to investing classification of cash and cash equivalents for entities with specified main business activities. | IFRS 18 para 56 | V |
 | 11.6 | IAS 28 para 18 fair value option: for investments held by, or through, a venture capital organisation, mutual fund, unit trust or similar entity. IFRS 18 C7 lets eligible companies switch on transition. | KPMG IFRG, IAS 28 FVO Q&A (2026) | V-sec |
 | 11.7 | **Primary source obtained.** S.R.O. 2444(I)/2025, Islamabad, 12 December 2025. Issued under s.510 read with s.225(1) of the Companies Act 2017. Partially modifies S.R.O. 633(I)/2014 (10 July 2014). Replaces "IAS-1, Presentation of Financial Statements" with "IFRS-18, Presentation and Disclosure in Financial Statements" and adds IFRS-19 (unlisted subsidiaries without public accountability, excluding Third Schedule clauses 1(b)(ii), 1(b)(iia), 1(b)(iii)). Applies to annual reporting periods beginning on or after 1 January 2027. Silent on early adoption. No Gazette reference and no page numbers shown. File no. SMD/PRDD/Comp/(108)/2023. Opened 11 Dec 2026. | SECP, https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/?wpdmdl=63251 | V |
+
+## 12. Addendum (12 December 2026): checks for the manual after the ChatGPT review
+
+The EU text (Reg. 2026/338) could not be reopened on 12 December 2026 (fetch-service limit). The checks below use XRB, *NZ IFRS 18* (https://xrb.govt.nz/dmsdocument/5113), which reproduces IFRS 18 and its consequential amendments with the same paragraph numbers.
+
+| # | Fact | Pinpoint | Status |
+|---|------|----------|--------|
+| 12.1 | Function presentation: qualitative description of the nature of expenses in each function line item | IFRS 18 para 82(b) (NZ p. 18) | V |
+| 12.2 | Single MPM note states MPMs give management's view and are not necessarily comparable with similarly labelled measures of other entities | para 122 | V |
+| 12.3 | Description of what the MPM communicates, including why management considers it useful | para 123(a); (b) calculation, (c) reconciliation, (d) tax and NCI effects, (e) tax method | V |
+| 12.4 | Public communications exclude oral communications, written transcripts of them and social media posts | B119 (NZ p. 47) | V |
+| 12.5 | MPMs relate to the same reporting period; communications issued routinely after the financial statements: consider the previous period's | B120–B122 (NZ p. 47) | V |
+| 12.6 | Para 61 concerns liabilities not arising only from raising finance; it is not the FX rule (B65) | para 61 (NZ p. 15); B65 (NZ p. 38) | V |
+| 12.7 | Additional per-share amounts only in the notes; numerator a para 69/86/118 total or subtotal or an MPM; basic and diluted with equal prominence | IAS 33 paras 73B–73C as amended (NZ p. 112) | V |
+| 12.8 | Interim reports give the MPM disclosures in IFRS 18 paras 121–125 | IAS 34 para 16A(m) as amended (NZ p. 114) | V |
+| 12.9 | After the 2026 IAS 28 amendments, the fair value option also covers entities whose main business activity is investing in assets; C7 transition switch | KPMG IFRG, *Fair value option for investments in associates and joint ventures*, 2 July 2026; IAS 28.18 | V-sec |
+| 12.10 | ICAP guidance on WPPF/WWF classification (raised by ChatGPT) | Not located in two searches | NV |
